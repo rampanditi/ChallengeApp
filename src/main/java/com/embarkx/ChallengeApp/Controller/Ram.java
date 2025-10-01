@@ -10,4 +10,8 @@ public class Ram {
     public String Display() {
         return "Hello, World!";
     }
+    @GetMapping("/hi")
+    public String hi() {
+        return "Hello, World!";
+    }
 }
